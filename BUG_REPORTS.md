@@ -35,9 +35,9 @@ Each product card should display the correct image corresponding to its product 
 All product cards display the same dog image, regardless of the product name.
 
 When an individual product is opened, its actual product image and product description is not displayed correctly.
-![Bug 1](Bug1.png)
-![Bug 1-1](Bug1-1.png)
-![Bug1-2](Bug1-2.png)
+![Bug 1](./reports/Bug1.png)
+![Bug 1-1](./reports/Bug1-1.png)
+![Bug1-2](./reports/Bug1-2.png)
 
 ### Bug 1
 
@@ -73,7 +73,7 @@ Incorrect product images can confuse customers and negatively affect product sel
 
 - Add to cart functionality does not work for some products.
 - Some products cannot be removed from the cart after being added.
-  ![Bug 2](Bug2.png)
+  ![Bug 2](./reports/Bug2.png)
 
 ### Impact
 
@@ -113,7 +113,7 @@ The application should validate the details and allow the customer to proceed to
 ### Actual Result
 
 The last name field does not accept input. Consequently, checkout validation fails and the customer cannot proceed to the next step.
-![Bug 3](Bug3.png)
+![Bug 3](./reports/Bug3.png)
 
 ### Impact
 
