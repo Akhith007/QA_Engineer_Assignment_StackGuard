@@ -5,6 +5,24 @@ from pages.login_page import LoginPage
 from pages.inventory_page import InventoryPage
 
 
+# @pytest.fixture
+# def context(browser):
+#     browser_context = browser.new_context(
+#         record_video_dir="videos/"
+#     )
+
+#     yield browser_context
+
+#     browser_context.close()
+
+
+@pytest.fixture
+def page(context):
+    page = context.new_page()
+    yield page
+    page.close()
+
+
 @pytest.fixture
 def login_page(page):
     login = LoginPage(page)
@@ -14,7 +32,6 @@ def login_page(page):
 
 @pytest.fixture
 def inventory_page(login_page):
-
     login_page.login("standard_user", "secret_sauce")
 
     inventory = InventoryPage(login_page.page)
